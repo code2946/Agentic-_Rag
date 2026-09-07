@@ -47,8 +47,8 @@ Prereqs: Docker Desktop, ~6 GB free RAM. A free Groq API key from
 <https://console.groq.com>.
 
 ```bash
-git clone https://github.com/code2946/Agentic-_Rag.git
-cd Agentic-_Rag
+git clone https://github.com/saxena-aryan-dev/agentic-rag.git
+cd agentic-rag
 cp .env.example .env
 # Edit .env and put your GROQ_API_KEY in
 docker compose up -d --build
